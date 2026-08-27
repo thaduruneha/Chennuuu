@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Brother ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Hearts -->
+    <div class="hearts"></div>
+
+    <!-- ================= MUSIC ================= -->
+
+    <audio id="bgMusic" loop preload="auto">
+        <source src="./audioo/rakhi-song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Button -->
+    <button class="music-btn" id="musicButton" onclick="toggleMusic()">
+        🎵
+    </button>
+
+
+    <!-- ================= PAGE 1 ================= -->
+
+    <section class="page active" id="page1">
+
+        <div class="content">
+
+            <p class="tiny">
+                A LITTLE SURPRISE FOR YOU...
+            </p>
+
+            <h1>
+                Hey Chenuuu!! ❤️
+            </h1>
+
+            <p>
+                I have made something special
+                <br>
+                just for you...
+            </p>
+
+            <button onclick="startSurprise()">
+                OPEN IT ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PAGE 2 ================= -->
+
+    <section class="page" id="page2">
+
+        <div class="content">
+
+            <h2>
+                HOW DARE YOU 😤
+            </h2>
+
+            <div class="emoji">
+                😒
+            </div>
+
+            <p>
+                Are you really ready for my surprise?
+            </p>
+
+            <div class="buttons">
+
+                <button onclick="nextPage(3)">
+                    YES ❤️
+                </button>
+
+                <button onclick="moveButton(this)">
+                    NO 😌
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PAGE 3 ================= -->
+
+    <section class="page" id="page3">
+
+        <div class="content">
+
+            <h2>
+                Are you really excited? 🥹
+            </h2>
+
+            <div class="emoji">
+                🥺
+            </div>
+
+            <p>
+                I hope you are...
+            </p>
+
+            <div class="buttons">
+
+                <button onclick="nextPage(4)">
+                    YES ❤️
+                </button>
+
+                <button onclick="nextPage(4)">
+                    YESSS 😍
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PAGE 4 ================= -->
+
+    <section class="page" id="page4">
+
+        <div class="content">
+
+            <h2>
+                I have made something for you 🎁
+            </h2>
+
+            <p>
+                Choose one gift...
+            </p>
+
+            <div class="gifts">
+
+                <!-- Gift 1 -->
+                <div class="gift" onclick="openGift(1)">
+
+                    <div class="lid"></div>
+                    <div class="box"></div>
+                    <div class="ribbon"></div>
+
+                </div>
+
+
+                <!-- Gift 2 -->
+                <div class="gift" onclick="openGift(2)">
+
+                    <div class="lid"></div>
+                    <div class="box"></div>
+                    <div class="ribbon"></div>
+
+                </div>
+
+
+                <!-- Gift 3 -->
+                <div class="gift" onclick="openGift(3)">
+
+                    <div class="lid"></div>
+                    <div class="box"></div>
+                    <div class="ribbon"></div>
+
+                </div>
+
+            </div>
+
+            <p class="hint">
+                CLICK ON ANY GIFT 🎀
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PAGE 5 ================= -->
+
+    <section class="page" id="page5">
+
+        <div class="content">
+
+            <h2 id="giftTitle">
+                A Special Gift For You ❤️
+            </h2>
+
+
+            <!-- BROTHER IMAGE -->
+
+            <div class="photo">
+
+                <img
+                    id="brotherPhoto"
+                    src="./images/b2.jpg"
+                    alt="Brother Photo"
+                >
+            </div>
+
+            
+
+
+            <p id="giftText">
+                You are not just my brother...
+                <br><br>
+
+                You are my favourite person
+                to annoy 😂❤️
+            </p>
+
+
+            <button onclick="nextPage(6)">
+                ONE MORE THING →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FINAL PAGE ================= -->
+
+    <section class="page" id="page6">
+
+        <div class="content final">
+
+            <div class="rakhi">
+                🪢
+            </div>
+
+            <h1>
+                Happy
+                <br>
+                Rakshabandhan
+                <br>
+                Chennuu!! ❤️
+            </h1>
+
+            <p>
+                Here's to more laughs,
+                <br>
+                random fights,
+                <br>
+                silly jokes
+                <br>
+                and all the sibling chaos! 🥹❤️
+            </p>
+
+
+            <div class="note">
+
+                No matter how much we fight,
+                <br>
+
+                you'll always be my favourite
+                brother. 🤍
+
+            </div>
+
+
+            <p class="signature">
+                — Your sister ❤️
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
